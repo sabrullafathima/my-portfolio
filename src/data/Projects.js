@@ -1,17 +1,23 @@
+import { leetCode } from "./projectContent/leetcode";
+import { security } from "./projectContent/security";
+import { devops } from "./projectContent/devops";
+
 const projects = [
   {
-    title: "LeetCode",
+    title: "Leetcode",
     description: "Solved DSA problems",
-    tags: ["DSA", "Java"],
+    tags: ["DSA", "Java", "design patterns"],
     screenshot: "/images/leetcode.png",
     linkId: "leetcode",
+    tasks: leetCode,
   },
   {
     title: "Security",
     description: "Implemented secure login",
     tags: ["Auth0", "JWT"],
-    screenshot: "/images/security.png",
+    screenshot: "/images/Security.png",
     linkId: "security",
+    tasks: security,
   },
   {
     title: "Performance Optimization",
@@ -32,7 +38,8 @@ const projects = [
     description: "Implemented secure login",
     tags: ["CI/CD", "Docker", "Kubernetes"],
     screenshot: "/images/devOps.png",
-    linkId: "devOps",
+    linkId: "devops",
+    tasks: devops,
   },
   {
     title: "Observability",

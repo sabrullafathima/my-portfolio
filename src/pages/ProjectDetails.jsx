@@ -1,13 +1,13 @@
 import React, { useState } from "react";
 import { FaCode } from "react-icons/fa";
 import { useParams } from "react-router-dom";
-import { projectContent } from "../data/ProjectContent";
+import projects from "../data/Projects";
 
 const ProjectDetails = () => {
   const { projectId } = useParams();
   const [selectedTask, setSelectedTask] = useState(null);
 
-  const project = projectContent[projectId];
+  const project = projects.find((p) => p.linkId === projectId);
 
   if (!project) {
     return (
@@ -46,14 +46,13 @@ const ProjectDetails = () => {
         ))}
       </div>
 
-      {/* Modal */}
       {selectedTask && (
         <div
-          onClick={() => setSelectedTask(null)} // click outside closes
+          onClick={() => setSelectedTask(null)}
           className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50"
         >
           <div
-            onClick={(e) => e.stopPropagation()} // prevent closing when clicking inside
+            onClick={(e) => e.stopPropagation()}
             className="bg-white rounded-lg p-6 w-full max-w-2xl shadow-xl relative overflow-y-auto max-h-[90vh]"
           >
             <button

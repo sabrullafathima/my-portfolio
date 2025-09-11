@@ -13,7 +13,6 @@ function App() {
       <div className="max-w-6xl mx-auto py-10">
         <Header />
         <Routes>
-          {/* Main Portfolio */}
           <Route
             path="/"
             element={
