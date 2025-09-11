@@ -1,6 +1,7 @@
 import React from "react";
 import ProjectCard from "./ProjectCard";
-import { projects } from "./ProjectData";
+import projects from "../../data/Projects";
+import { projectContent } from "../../data/ProjectContent";
 
 const ProjectSection = () => {
   return (
@@ -12,12 +13,16 @@ const ProjectSection = () => {
           <div className="flex space-x-4 pb-4 overflow-x-scroll scrollbar-hide scroll-smooth">
             {projects.map((project, index) => (
               <div key={index} className="min-w-[300px]">
-                <ProjectCard
-                  title={project.title}
-                  description={project.description}
-                  tags={project.tags}
-                  screenshot={project.screenshot}
-                />
+                {Object.entries(projectContent).map(([key, project]) => (
+                  <ProjectCard
+                    title={project.title}
+                    description={project.description}
+                    tags={project.tags}
+                    screenshot={project.screenshot}
+                    linkId={project.linkId}
+                    itemCount={project.tasks ? project.tasks.length : 0}
+                  />
+                ))}
               </div>
             ))}
           </div>

@@ -1,6 +1,6 @@
 import React from "react";
 import SkillCard from "./SkillCard";
-import { Skills } from "./Skills";
+import { Skills } from "../../data/Skills";
 
 const SkillsSection = () => {
   return (
