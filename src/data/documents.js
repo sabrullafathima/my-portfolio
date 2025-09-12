@@ -1,8 +1,8 @@
-import { leetCode } from "./projectContent/leetcode";
-import { security } from "./projectContent/security";
-import { devops } from "./projectContent/devops";
+import { leetCode } from "./documentContent/leetcode";
+import { security } from "./documentContent/security";
+import { devops } from "./documentContent/devops";
 
-const projects = [
+const documents = [
   {
     title: "Leetcode",
     description: "Solved DSA problems",
@@ -50,4 +50,4 @@ const projects = [
   },
 ];
 
-export default projects;
+export default documents;

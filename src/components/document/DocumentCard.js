@@ -1,6 +1,6 @@
 import { useNavigate } from "react-router-dom";
 
-const ProjectCard = ({
+const DocumentCard = ({
   title,
   description,
   tags,
@@ -11,7 +11,7 @@ const ProjectCard = ({
   const navigate = useNavigate();
 
   const handleClick = () => {
-    navigate(`/projects/${linkId}`);
+    navigate(`/docs/${linkId}`);
   };
 
   return (
@@ -20,8 +20,8 @@ const ProjectCard = ({
       className="relative group cursor-pointer bg-white p-5 rounded-lg shadow-md border w-full max-w-sm hover:shadow-lg transition h-96 flex flex-col justify-between"
     >
       {/* Hover overlay */}
-      <div className="absolute inset-0 bg-black bg-opacity-60 flex items-center justify-center text-white text-xl font-bold opacity-0 group-hover:opacity-100 transition-transform transform translate-y-4 group-hover:translate-y-0 rounded-lg">
-        {itemCount} Tasks
+      <div className="absolute inset-0 bg-black bg-opacity-60 flex items-center justify-center text-white text-xl font-bold opacity-0 group-hover:opacity-100 transition-transform transform translate-y-4 group-hover:translate-y-0 rounded-xl">
+        {itemCount} Items
       </div>
 
       {screenshot ? (
@@ -51,4 +51,4 @@ const ProjectCard = ({
   );
 };
 
-export default ProjectCard;
+export default DocumentCard;
